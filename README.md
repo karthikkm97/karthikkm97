@@ -76,7 +76,7 @@ Full-stack store with catalog, cart, authentication, and multi-step checkout.
 
 ## 💼 Professional Highlights
 
-- ⚡ Built **4 production HRMS modules** (attendance, payroll, leave, approvals), cutting manual HR processing time by **~40%**
+- ⚡ Built **4 production HRMS modules** (Payroll, Pension, Gratuity, approvals), cutting manual HR processing time by **~40%**
 - 🔐 Engineered **RBAC + tamper-evident audit trail** with JWT, passing security review with **zero findings**
 - 🧱 Applied **SOLID, DDD** and layered repository-service-controller architecture across modules
 - 📊 Delivered real-time React dashboards adopted by **3 departments**
